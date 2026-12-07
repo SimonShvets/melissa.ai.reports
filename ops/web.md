@@ -1,33 +1,39 @@
 # Чтение страниц за 14 дн.
 
-- ok: 129, токенов 1521868
-- blocked: 9, токенов 977
+- ok: 150, токенов 1748862
+- blocked: 10, токенов 1101
+- thin: 10, токенов 155
 - failed: 8, токенов 0
 - closed: 7, токенов 0
-- thin: 5, токенов 28
-- cached: 3, токенов 0
+- cached: 5, токенов 0
 - refused: 1, токенов 0
 
 | сайт | итог | раз | токенов |
 |---|---|---|---|
-| expat.com | ok | 11 | 101530 |
-| apps.apple.com | ok | 6 | 11864 |
+| expat.com | ok | 15 | 120024 |
+| apps.apple.com | ok | 7 | 11864 |
 | vietnamspot.ru | ok | 6 | 112268 |
 | e.vnexpress.net | ok | 5 | 136852 |
 | vietnamnet.vn | failed | 5 | 0 |
+| e27.co | ok | 4 | 142559 |
 | food.grab.com | ok | 4 | 4114 |
 | grab.com | ok | 4 | 38658 |
+| siemreaphub.com | ok | 4 | 9495 |
 | vietnamnews.vn | blocked | 4 | 368 |
-| e27.co | ok | 3 | 112100 |
 | news.ycombinator.com | ok | 3 | 73907 |
-| siemreaphub.com | ok | 3 | 7523 |
+| wanderlog.com | ok | 3 | 68571 |
 | bakermckenzie.com | ok | 2 | 11716 |
 | bls.gov | ok | 2 | 26188 |
+| dfdl.com | thin | 2 | 30 |
+| en.vneconomy.vn | ok | 2 | 6965 |
 | example.com | ok | 2 | 682 |
 | expat.com | blocked | 2 | 237 |
+| foodpanda.com.kh | thin | 2 | 26 |
+| happycow.net | ok | 2 | 43719 |
 | ips-cambodia.com | ok | 2 | 43878 |
 | kh.andersen.com | ok | 2 | 6529 |
 | sapo.vn | ok | 2 | 32583 |
+| thestar.com.my | ok | 2 | 32817 |
 | vcci.com.vn | ok | 2 | 20462 |
 | 5405998877459.gumroad.com | ok | 1 | 447 |
 | aceround.app | ok | 1 | 5095 |
@@ -38,25 +44,30 @@
 | apps.apple.com | thin | 1 | 0 |
 | apsara-digital.pages.dev | ok | 1 | 2470 |
 | arxiv.org | ok | 1 | 8878 |
+| aseanbriefing.com | ok | 1 | 29251 |
 | baodanang.vn | failed | 1 | 0 |
 | baovanhoa.vn | ok | 1 | 10573 |
 | bfm.ru | ok | 1 | 19743 |
 | bigseller.com | ok | 1 | 14066 |
 | bizhub.vietnamnews.vn | ok | 1 | 5646 |
 | blogs.duanemorris.com | ok | 1 | 3539 |
+| business-humanrights.org | blocked | 1 | 124 |
 | business.google.com | ok | 1 | 2295 |
 | cambodgemag.com | ok | 1 | 4545 |
 | cambodianess.com | ok | 1 | 4981 |
+| cambodianess.com | thin | 1 | 9 |
+| cambojanews.com | ok | 1 | 7224 |
 | capterra.com | closed | 1 | 0 |
 | china-briefing.com | ok | 1 | 20346 |
 | chops.vn | ok | 1 | 2074 |
 | daibieunhandan.vn | ok | 1 | 9448 |
 | dev.to | ok | 1 | 9144 |
-| dfdl.com | thin | 1 | 15 |
+| dfdl.com | ok | 1 | 5558 |
 | e27.co | cached | 1 | 0 |
-| en.vneconomy.vn | ok | 1 | 3230 |
+| econ.ucsb.edu | ok | 1 | 13313 |
 | english.vov.vn | ok | 1 | 7631 |
 | es.restaurantguru.com | thin | 1 | 13 |
+| eurocham-cambodia.org | ok | 1 | 923 |
 | extensionembed.wanderlog.com | ok | 1 | 19797 |
 | foody.vn | ok | 1 | 8566 |
 | g2.com | closed | 1 | 0 |
@@ -65,14 +76,15 @@
 | guesty.com | ok | 1 | 18883 |
 | gurachek.substack.com | ok | 1 | 4040 |
 | habr.com | ok | 1 | 4589 |
-| happycow.net | ok | 1 | 27431 |
 | happyheartcafe.vn | ok | 1 | 2630 |
 | hellointerview.com | ok | 1 | 1451 |
 | help.hospitable.com | ok | 1 | 8833 |
 | hoiandaytrip.com | ok | 1 | 19469 |
+| index.vn | ok | 1 | 4682 |
 | indiehackers.com | ok | 1 | 16313 |
 | internationalinvestment.biz | ok | 1 | 7936 |
 | internations.org | closed | 1 | 0 |
+| ips-cambodia.com | thin | 1 | 77 |
 | jblmekong.com | ok | 1 | 1205 |
 | ketoananpha.vn | ok | 1 | 10065 |
 | ketoanleanh.edu.vn | ok | 1 | 32452 |
@@ -86,6 +98,7 @@
 | movetoasia.com | ok | 1 | 3246 |
 | muaban.net | ok | 1 | 3171 |
 | news.laodong.vn | ok | 1 | 16790 |
+| news.osu.edu | cached | 1 | 0 |
 | news.osu.edu | ok | 1 | 2943 |
 | nomadlawyer.org | ok | 1 | 11261 |
 | opendevelopmentcambodia.net | ok | 1 | 23439 |
@@ -95,6 +108,7 @@
 | play.google.com | ok | 1 | 6041 |
 | producthunt.com | blocked | 1 | 122 |
 | reddit.com | closed | 1 | 0 |
+| scmp.com | ok | 1 | 1438 |
 | score.org | ok | 1 | 20705 |
 | sggp.org.vn | ok | 1 | 36368 |
 | skool.com | ok | 1 | 1437 |
@@ -102,10 +116,10 @@
 | solvery.io | ok | 1 | 7644 |
 | t-j.ru | ok | 1 | 50392 |
 | techinasia.com | closed | 1 | 0 |
+| thefreshloaf.com | ok | 1 | 8019 |
 | theins.ru | ok | 1 | 14366 |
 | theinvestor.vn | ok | 1 | 9260 |
 | thesmartlocal.com | ok | 1 | 10655 |
-| thestar.com.my | ok | 1 | 15750 |
 | tilleke.com | ok | 1 | 7149 |
 | toplist.vn | ok | 1 | 21759 |
 | tripadvisor.co.uk | thin | 1 | 0 |
@@ -119,5 +133,6 @@
 | viettimes.vn | ok | 1 | 23908 |
 | vir.com.vn | cached | 1 | 0 |
 | vir.com.vn | ok | 1 | 7110 |
+| vntravellive.com | cached | 1 | 0 |
 | vntravellive.com | ok | 1 | 13242 |
 | websearch | refused | 1 | 0 |
