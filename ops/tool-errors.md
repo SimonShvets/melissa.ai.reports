@@ -4,7 +4,7 @@
 
 | инструмент | код | шаблон | раз | последний |
 |---|---|---|---|---|
-| biz_assumption_set | Sda50d9 | (текст из готовой строки) AssumptionRepository.cs:276 | 8 | 2026-12-06 20:47 |
+| biz_assumption_set | Sda50d9 | (текст из готовой строки) AssumptionRepository.cs:276 | 11 | 2026-12-08 19:16 |
 | biz_assumption_set | legacy |  | 3 | 2026-12-04 02:39 |
 | biz_assumption_retire | V7ff41e | У идеи #{ideaId} нет активного допущения {k}. | 2 | 2026-12-05 12:28 |
 | biz_variants_save | S270e43 | (текст из готовой строки) FramingRepository.cs:290 | 2 | 2026-12-06 13:06 |
@@ -27,55 +27,55 @@
 
 | инструмент | вызовов | ошибок | среднее, мс | максимум, мс |
 |---|---|---|---|---|
-| biz_assumption_set | 280 | 13 | 56 | 1692 |
-| market_fact_link | 244 | 0 | 18 | 248 |
-| market_fact_save | 208 | 1 | 38 | 562 |
-| web_read | 163 | 0 | 6103 | 18303 |
-| heavy_queue_next | 60 | 0 | 51 | 1085 |
-| settings_get | 54 | 0 | 102 | 625 |
-| biz_sensitivity | 53 | 0 | 21 | 310 |
-| biz_idea_get | 48 | 0 | 34 | 249 |
-| biz_score_set | 47 | 0 | 71 | 644 |
-| biz_model_run | 45 | 1 | 92 | 550 |
-| market_fact_search | 45 | 0 | 303 | 1935 |
-| biz_framing_show | 37 | 0 | 97 | 418 |
-| biz_assumptions_get | 36 | 0 | 104 | 569 |
-| biz_idea_update | 36 | 0 | 28 | 117 |
-| biz_score_rubric | 36 | 0 | 6 | 43 |
-| biz_decision_log | 32 | 0 | 42 | 320 |
-| biz_job_check | 30 | 0 | 12 | 67 |
+| biz_assumption_set | 292 | 16 | 55 | 1692 |
+| market_fact_link | 261 | 0 | 18 | 248 |
+| market_fact_save | 225 | 1 | 37 | 562 |
+| web_read | 197 | 0 | 5980 | 18303 |
+| heavy_queue_next | 84 | 0 | 52 | 1085 |
+| settings_get | 57 | 0 | 97 | 625 |
+| biz_sensitivity | 55 | 0 | 33 | 381 |
+| biz_score_set | 50 | 0 | 70 | 644 |
+| biz_idea_get | 49 | 0 | 34 | 249 |
+| biz_model_run | 46 | 1 | 93 | 550 |
+| market_fact_search | 46 | 0 | 298 | 1935 |
+| biz_idea_update | 40 | 0 | 27 | 117 |
+| biz_framing_show | 39 | 0 | 95 | 418 |
+| biz_score_rubric | 38 | 0 | 6 | 43 |
+| biz_assumptions_get | 37 | 0 | 102 | 569 |
+| biz_decision_log | 33 | 0 | 45 | 320 |
+| biz_job_check | 33 | 0 | 11 | 67 |
+| memory_save | 31 | 0 | 42 | 240 |
+| scout_duplicate_check | 31 | 0 | 237 | 1195 |
+| scout_candidate_save | 30 | 1 | 261 | 4324 |
 | biz_idea_save | 28 | 0 | 18 | 114 |
-| memory_save | 27 | 0 | 40 | 240 |
 | routine_mark | 27 | 0 | 84 | 580 |
-| scout_candidate_save | 24 | 1 | 302 | 4324 |
-| biz_improvement_save | 23 | 2 | 87 | 778 |
-| run_log_finish | 23 | 0 | 34 | 216 |
-| scout_duplicate_check | 23 | 0 | 237 | 1195 |
-| biz_morph_build | 19 | 2 | 586 | 1744 |
-| biz_variants_save | 19 | 2 | 140 | 873 |
-| biz_framing_start | 17 | 0 | 101 | 498 |
-| biz_variants_score | 17 | 0 | 349 | 1259 |
-| biz_framing_choose | 16 | 0 | 251 | 992 |
+| biz_improvement_save | 24 | 2 | 85 | 778 |
+| run_log_finish | 24 | 0 | 36 | 216 |
+| biz_morph_build | 20 | 2 | 568 | 1744 |
+| biz_variants_save | 20 | 2 | 142 | 873 |
+| biz_framing_start | 18 | 0 | 100 | 498 |
+| biz_variants_score | 18 | 0 | 361 | 1259 |
+| biz_framing_choose | 17 | 0 | 263 | 992 |
 | bot_proposal_add | 16 | 0 | 78 | 215 |
-| run_log_start | 13 | 1 | 65 | 236 |
+| run_log_start | 14 | 1 | 104 | 611 |
+| biz_ideas_intake | 10 | 0 | 389 | 952 |
 | bot_proposal_list | 10 | 0 | 145 | 312 |
 | memory_search | 10 | 2 | 8252 | 30053 |
-| biz_ideas_intake | 8 | 0 | 451 | 952 |
-| biz_projection | 8 | 0 | 54 | 396 |
+| biz_projection | 9 | 0 | 62 | 396 |
 | usage_snapshot_save | 8 | 2 | 56 | 132 |
+| biz_ideas_list | 7 | 0 | 84 | 331 |
+| biz_unit_economics | 7 | 0 | 15 | 60 |
 | app_reviews | 6 | 0 | 372 | 793 |
-| biz_ideas_list | 6 | 0 | 97 | 331 |
-| biz_unit_economics | 6 | 0 | 17 | 60 |
+| biz_score_show | 6 | 0 | 114 | 344 |
+| reminders_due | 6 | 0 | 307 | 1405 |
+| scout_signals_save | 6 | 0 | 309 | 1018 |
 | biz_assumption_retire | 5 | 3 | 92 | 232 |
 | biz_rank | 5 | 0 | 182 | 672 |
-| reminders_due | 5 | 0 | 367 | 1405 |
-| biz_score_show | 4 | 0 | 165 | 344 |
+| scout_run_finish | 5 | 0 | 224 | 500 |
+| scout_run_start | 5 | 0 | 862 | 1401 |
 | biz_shelf | 4 | 0 | 118 | 215 |
 | ops_status | 4 | 0 | 27 | 72 |
 | scout_mini_done | 4 | 0 | 150 | 428 |
-| scout_run_finish | 4 | 0 | 260 | 500 |
-| scout_run_start | 4 | 0 | 727 | 1287 |
-| scout_signals_save | 4 | 0 | 365 | 1018 |
 | biz_decision_close | 3 | 0 | 607 | 1590 |
 | biz_decision_list | 3 | 0 | 112 | 214 |
 | ping | 3 | 0 | 6 | 9 |

@@ -1,20 +1,21 @@
 # Чтение страниц за 14 дн.
 
-- ok: 150, токенов 1748862
-- blocked: 10, токенов 1101
-- thin: 10, токенов 155
+- ok: 178, токенов 1923728
+- thin: 14, токенов 983
+- blocked: 11, токенов 1223
 - failed: 8, токенов 0
 - closed: 7, токенов 0
-- cached: 5, токенов 0
+- cached: 6, токенов 0
 - refused: 1, токенов 0
 
 | сайт | итог | раз | токенов |
 |---|---|---|---|
-| expat.com | ok | 15 | 120024 |
+| expat.com | ok | 25 | 186927 |
 | apps.apple.com | ok | 7 | 11864 |
+| e.vnexpress.net | ok | 6 | 150183 |
 | vietnamspot.ru | ok | 6 | 112268 |
-| e.vnexpress.net | ok | 5 | 136852 |
 | vietnamnet.vn | failed | 5 | 0 |
+| dfdl.com | thin | 4 | 60 |
 | e27.co | ok | 4 | 142559 |
 | food.grab.com | ok | 4 | 4114 |
 | grab.com | ok | 4 | 38658 |
@@ -24,7 +25,7 @@
 | wanderlog.com | ok | 3 | 68571 |
 | bakermckenzie.com | ok | 2 | 11716 |
 | bls.gov | ok | 2 | 26188 |
-| dfdl.com | thin | 2 | 30 |
+| dev.to | ok | 2 | 14530 |
 | en.vneconomy.vn | ok | 2 | 6965 |
 | example.com | ok | 2 | 682 |
 | expat.com | blocked | 2 | 237 |
@@ -32,18 +33,22 @@
 | happycow.net | ok | 2 | 43719 |
 | ips-cambodia.com | ok | 2 | 43878 |
 | kh.andersen.com | ok | 2 | 6529 |
+| news.tuoitre.vn | ok | 2 | 7132 |
+| producthunt.com | blocked | 2 | 244 |
 | sapo.vn | ok | 2 | 32583 |
 | thestar.com.my | ok | 2 | 32817 |
 | vcci.com.vn | ok | 2 | 20462 |
 | 5405998877459.gumroad.com | ok | 1 | 447 |
 | aceround.app | ok | 1 | 5095 |
 | airroi.com | ok | 1 | 16725 |
+| altrady.com | ok | 1 | 11470 |
 | amis.misa.vn | ok | 1 | 25900 |
 | amthuchiendai.vn | ok | 1 | 13786 |
 | app.wanderlog.com | ok | 1 | 22879 |
 | apps.apple.com | thin | 1 | 0 |
 | apsara-digital.pages.dev | ok | 1 | 2470 |
 | arxiv.org | ok | 1 | 8878 |
+| arxiv.org | thin | 1 | 26 |
 | aseanbriefing.com | ok | 1 | 29251 |
 | baodanang.vn | failed | 1 | 0 |
 | baovanhoa.vn | ok | 1 | 10573 |
@@ -60,15 +65,19 @@
 | capterra.com | closed | 1 | 0 |
 | china-briefing.com | ok | 1 | 20346 |
 | chops.vn | ok | 1 | 2074 |
+| coingape.com | ok | 1 | 11175 |
 | daibieunhandan.vn | ok | 1 | 9448 |
-| dev.to | ok | 1 | 9144 |
 | dfdl.com | ok | 1 | 5558 |
+| dotnet.microsoft.com | ok | 1 | 4347 |
+| drops.dagstuhl.de | cached | 1 | 0 |
+| drops.dagstuhl.de | ok | 1 | 5699 |
 | e27.co | cached | 1 | 0 |
 | econ.ucsb.edu | ok | 1 | 13313 |
 | english.vov.vn | ok | 1 | 7631 |
 | es.restaurantguru.com | thin | 1 | 13 |
 | eurocham-cambodia.org | ok | 1 | 923 |
 | extensionembed.wanderlog.com | ok | 1 | 19797 |
+| faculty.haas.berkeley.edu | ok | 1 | 13054 |
 | foody.vn | ok | 1 | 8566 |
 | g2.com | closed | 1 | 0 |
 | google.com | closed | 1 | 0 |
@@ -80,6 +89,7 @@
 | hellointerview.com | ok | 1 | 1451 |
 | help.hospitable.com | ok | 1 | 8833 |
 | hoiandaytrip.com | ok | 1 | 19469 |
+| hyrotrader.com | ok | 1 | 2348 |
 | index.vn | ok | 1 | 4682 |
 | indiehackers.com | ok | 1 | 16313 |
 | internationalinvestment.biz | ok | 1 | 7936 |
@@ -103,11 +113,16 @@
 | nomadlawyer.org | ok | 1 | 11261 |
 | opendevelopmentcambodia.net | ok | 1 | 23439 |
 | ophyai.com | ok | 1 | 6044 |
+| parish.cv | ok | 1 | 5107 |
 | payhip.com | blocked | 1 | 118 |
 | phnompenhpost.com | ok | 1 | 11013 |
 | play.google.com | ok | 1 | 6041 |
-| producthunt.com | blocked | 1 | 122 |
+| policyedge.in | ok | 1 | 4323 |
+| qualitybytes.de | ok | 1 | 2144 |
+| quantpedia.com | ok | 1 | 4529 |
 | reddit.com | closed | 1 | 0 |
+| rentals-danang.pages.dev | ok | 1 | 1489 |
+| rubenespada.es | ok | 1 | 2794 |
 | scmp.com | ok | 1 | 1438 |
 | score.org | ok | 1 | 20705 |
 | sggp.org.vn | ok | 1 | 36368 |
@@ -117,14 +132,17 @@
 | t-j.ru | ok | 1 | 50392 |
 | techinasia.com | closed | 1 | 0 |
 | thefreshloaf.com | ok | 1 | 8019 |
+| thegodfunded.com | ok | 1 | 10404 |
 | theins.ru | ok | 1 | 14366 |
 | theinvestor.vn | ok | 1 | 9260 |
 | thesmartlocal.com | ok | 1 | 10655 |
 | tilleke.com | ok | 1 | 7149 |
 | toplist.vn | ok | 1 | 21759 |
+| tradezella.com | thin | 1 | 772 |
 | tripadvisor.co.uk | thin | 1 | 0 |
 | tripadvisor.com | thin | 1 | 0 |
 | trustpilot.com | closed | 1 | 0 |
+| vibecoderescue.dev | ok | 1 | 3231 |
 | vietanlaw.com | cached | 1 | 0 |
 | vietanlaw.com | ok | 1 | 6760 |
 | vietnam-briefing.com | ok | 1 | 8787 |
