@@ -1,19 +1,19 @@
 # Чтение страниц за 14 дн.
 
-- ok: 195, токенов 2050210
-- thin: 18, токенов 1001
+- ok: 204, токенов 2117244
+- thin: 19, токенов 1090
 - blocked: 15, токенов 1703
+- cached: 11, токенов 0
 - failed: 11, токенов 0
-- cached: 9, токенов 0
 - closed: 7, токенов 0
 - refused: 1, токенов 0
 
 | сайт | итог | раз | токенов |
 |---|---|---|---|
-| expat.com | ok | 28 | 207865 |
-| apps.apple.com | ok | 9 | 11864 |
+| expat.com | ok | 32 | 225689 |
+| apps.apple.com | ok | 11 | 11864 |
+| e.vnexpress.net | ok | 7 | 177196 |
 | vietnamspot.ru | ok | 7 | 131311 |
-| e.vnexpress.net | ok | 6 | 150183 |
 | vietnamnet.vn | failed | 6 | 0 |
 | vietnamnews.vn | blocked | 6 | 552 |
 | apps.apple.com | thin | 4 | 0 |
@@ -23,14 +23,15 @@
 | grab.com | ok | 4 | 38658 |
 | siemreaphub.com | ok | 4 | 9495 |
 | wanderlog.com | ok | 4 | 78818 |
+| dev.to | ok | 3 | 20668 |
 | news.ycombinator.com | ok | 3 | 73907 |
 | bakermckenzie.com | ok | 2 | 11716 |
 | bls.gov | ok | 2 | 26188 |
 | community.shopify.com | ok | 2 | 9657 |
-| dev.to | ok | 2 | 14530 |
 | en.vneconomy.vn | ok | 2 | 6965 |
 | example.com | ok | 2 | 682 |
 | expat.com | blocked | 2 | 237 |
+| expat.com | cached | 2 | 0 |
 | fablabs.io | ok | 2 | 5578 |
 | foodpanda.com.kh | thin | 2 | 26 |
 | happycow.net | ok | 2 | 43719 |
@@ -95,6 +96,7 @@
 | happyheartcafe.vn | ok | 1 | 2630 |
 | hellointerview.com | ok | 1 | 1451 |
 | help.hospitable.com | ok | 1 | 8833 |
+| herodevs.com | ok | 1 | 16059 |
 | hoiandaytrip.com | ok | 1 | 19469 |
 | hyrotrader.com | ok | 1 | 2348 |
 | index.vn | ok | 1 | 4682 |
@@ -155,6 +157,7 @@
 | tripadvisor.co.uk | thin | 1 | 0 |
 | tripadvisor.com | thin | 1 | 0 |
 | trustpilot.com | closed | 1 | 0 |
+| upwork.com | thin | 1 | 89 |
 | vibecoderescue.dev | ok | 1 | 3231 |
 | vietanlaw.com | cached | 1 | 0 |
 | vietanlaw.com | ok | 1 | 6760 |
