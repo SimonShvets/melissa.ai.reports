@@ -1,17 +1,17 @@
 # Чтение страниц за 14 дн.
 
-- ok: 204, токенов 2117244
+- ok: 211, токенов 2203123
 - thin: 19, токенов 1090
 - blocked: 15, токенов 1703
-- cached: 11, токенов 0
+- cached: 12, токенов 0
 - failed: 11, токенов 0
 - closed: 7, токенов 0
 - refused: 1, токенов 0
 
 | сайт | итог | раз | токенов |
 |---|---|---|---|
-| expat.com | ok | 32 | 225689 |
-| apps.apple.com | ok | 11 | 11864 |
+| expat.com | ok | 33 | 230263 |
+| apps.apple.com | ok | 13 | 11864 |
 | e.vnexpress.net | ok | 7 | 177196 |
 | vietnamspot.ru | ok | 7 | 131311 |
 | vietnamnet.vn | failed | 6 | 0 |
@@ -23,11 +23,12 @@
 | grab.com | ok | 4 | 38658 |
 | siemreaphub.com | ok | 4 | 9495 |
 | wanderlog.com | ok | 4 | 78818 |
+| community.shopify.com | ok | 3 | 14373 |
 | dev.to | ok | 3 | 20668 |
 | news.ycombinator.com | ok | 3 | 73907 |
 | bakermckenzie.com | ok | 2 | 11716 |
 | bls.gov | ok | 2 | 26188 |
-| community.shopify.com | ok | 2 | 9657 |
+| en.vietnamplus.vn | ok | 2 | 25886 |
 | en.vneconomy.vn | ok | 2 | 6965 |
 | example.com | ok | 2 | 682 |
 | expat.com | blocked | 2 | 237 |
@@ -81,6 +82,7 @@
 | drops.dagstuhl.de | ok | 1 | 5699 |
 | e27.co | cached | 1 | 0 |
 | econ.ucsb.edu | ok | 1 | 13313 |
+| en.vietstock.vn | ok | 1 | 50703 |
 | english.vov.vn | ok | 1 | 7631 |
 | es.restaurantguru.com | thin | 1 | 13 |
 | eurocham-cambodia.org | ok | 1 | 923 |
@@ -99,6 +101,7 @@
 | herodevs.com | ok | 1 | 16059 |
 | hoiandaytrip.com | ok | 1 | 19469 |
 | hyrotrader.com | ok | 1 | 2348 |
+| index.vn | cached | 1 | 0 |
 | index.vn | ok | 1 | 4682 |
 | indiehackers.com | ok | 1 | 16313 |
 | internationalinvestment.biz | ok | 1 | 7936 |
