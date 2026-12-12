@@ -1,26 +1,28 @@
 # Чтение страниц за 14 дн.
 
-- ok: 211, токенов 2203123
+- ok: 221, токенов 2271938
 - thin: 19, токенов 1090
 - blocked: 15, токенов 1703
-- cached: 12, токенов 0
+- cached: 15, токенов 0
 - failed: 11, токенов 0
 - closed: 7, токенов 0
 - refused: 1, токенов 0
 
 | сайт | итог | раз | токенов |
 |---|---|---|---|
-| expat.com | ok | 33 | 230263 |
+| expat.com | ok | 40 | 280570 |
 | apps.apple.com | ok | 13 | 11864 |
 | e.vnexpress.net | ok | 7 | 177196 |
 | vietnamspot.ru | ok | 7 | 131311 |
 | vietnamnet.vn | failed | 6 | 0 |
 | vietnamnews.vn | blocked | 6 | 552 |
+| expat.com | cached | 5 | 0 |
 | apps.apple.com | thin | 4 | 0 |
 | dfdl.com | thin | 4 | 60 |
 | e27.co | ok | 4 | 142559 |
 | food.grab.com | ok | 4 | 4114 |
 | grab.com | ok | 4 | 38658 |
+| news.tuoitre.vn | ok | 4 | 14410 |
 | siemreaphub.com | ok | 4 | 9495 |
 | wanderlog.com | ok | 4 | 78818 |
 | community.shopify.com | ok | 3 | 14373 |
@@ -32,13 +34,12 @@
 | en.vneconomy.vn | ok | 2 | 6965 |
 | example.com | ok | 2 | 682 |
 | expat.com | blocked | 2 | 237 |
-| expat.com | cached | 2 | 0 |
 | fablabs.io | ok | 2 | 5578 |
 | foodpanda.com.kh | thin | 2 | 26 |
 | happycow.net | ok | 2 | 43719 |
 | ips-cambodia.com | ok | 2 | 43878 |
 | kh.andersen.com | ok | 2 | 6529 |
-| news.tuoitre.vn | ok | 2 | 7132 |
+| phnompenhpost.com | ok | 2 | 22243 |
 | producthunt.com | blocked | 2 | 244 |
 | sapo.vn | ok | 2 | 32583 |
 | thesmartlocal.com | ok | 2 | 16894 |
@@ -128,7 +129,6 @@
 | ophyai.com | ok | 1 | 6044 |
 | parish.cv | ok | 1 | 5107 |
 | payhip.com | blocked | 1 | 118 |
-| phnompenhpost.com | ok | 1 | 11013 |
 | play.google.com | ok | 1 | 6041 |
 | policyedge.in | ok | 1 | 4323 |
 | pos.toasttab.com | ok | 1 | 14582 |
