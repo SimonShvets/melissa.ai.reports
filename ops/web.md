@@ -1,7 +1,7 @@
 # Чтение страниц за 14 дн.
 
-- ok: 224, токенов 2288875
-- thin: 19, токенов 1090
+- ok: 231, токенов 2332577
+- thin: 21, токенов 1090
 - blocked: 15, токенов 1703
 - cached: 15, токенов 0
 - failed: 11, токенов 0
@@ -11,13 +11,13 @@
 | сайт | итог | раз | токенов |
 |---|---|---|---|
 | expat.com | ok | 40 | 280570 |
-| apps.apple.com | ok | 13 | 11864 |
+| apps.apple.com | ok | 15 | 11864 |
 | e.vnexpress.net | ok | 7 | 177196 |
 | vietnamspot.ru | ok | 7 | 131311 |
+| apps.apple.com | thin | 6 | 0 |
 | vietnamnet.vn | failed | 6 | 0 |
 | vietnamnews.vn | blocked | 6 | 552 |
 | expat.com | cached | 5 | 0 |
-| apps.apple.com | thin | 4 | 0 |
 | dfdl.com | thin | 4 | 60 |
 | e27.co | ok | 4 | 142559 |
 | food.grab.com | ok | 4 | 4114 |
@@ -28,6 +28,7 @@
 | community.shopify.com | ok | 3 | 14373 |
 | dev.to | ok | 3 | 20668 |
 | news.ycombinator.com | ok | 3 | 73907 |
+| aseanbriefing.com | ok | 2 | 56009 |
 | bakermckenzie.com | ok | 2 | 11716 |
 | bls.gov | ok | 2 | 26188 |
 | en.vietnamplus.vn | ok | 2 | 25886 |
@@ -56,7 +57,7 @@
 | apsara-digital.pages.dev | ok | 1 | 2470 |
 | arxiv.org | ok | 1 | 8878 |
 | arxiv.org | thin | 1 | 26 |
-| aseanbriefing.com | ok | 1 | 29251 |
+| atcamconsulting.com | ok | 1 | 2390 |
 | baodanang.vn | failed | 1 | 0 |
 | baovanhoa.vn | ok | 1 | 10573 |
 | bfm.ru | ok | 1 | 19743 |
@@ -64,6 +65,7 @@
 | bizhub.vietnamnews.vn | ok | 1 | 5646 |
 | blogs.duanemorris.com | ok | 1 | 3539 |
 | bls.gov | cached | 1 | 0 |
+| bmixconsultant.com | ok | 1 | 4016 |
 | business-humanrights.org | blocked | 1 | 124 |
 | business.google.com | ok | 1 | 2295 |
 | cambodgemag.com | ok | 1 | 4545 |
@@ -114,6 +116,7 @@
 | ketoananpha.vn | ok | 1 | 10065 |
 | ketoanleanh.edu.vn | ok | 1 | 32452 |
 | khmertimeskh.com | blocked | 1 | 132 |
+| lapaixpartners-assoc.com.kh | ok | 1 | 2109 |
 | livingdanang-site.pages.dev | ok | 1 | 773 |
 | menutiger.com | ok | 1 | 6880 |
 | moandanang-astro.pages.dev | ok | 1 | 3763 |
@@ -178,3 +181,4 @@
 | vntravellive.com | ok | 1 | 13242 |
 | websearch | refused | 1 | 0 |
 | yellowpages.vn | blocked | 1 | 187 |
+| ykgglobal.com | ok | 1 | 8429 |
