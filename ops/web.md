@@ -1,23 +1,25 @@
 # Чтение страниц за 14 дн.
 
-- ok: 231, токенов 2332577
-- thin: 21, токенов 1090
-- blocked: 15, токенов 1703
-- cached: 15, токенов 0
+- ok: 245, токенов 2437336
+- thin: 22, токенов 1230
+- blocked: 17, токенов 1937
+- cached: 16, токенов 0
 - failed: 11, токенов 0
 - closed: 7, токенов 0
 - refused: 1, токенов 0
 
 | сайт | итог | раз | токенов |
 |---|---|---|---|
-| expat.com | ok | 40 | 280570 |
-| apps.apple.com | ok | 15 | 11864 |
+| expat.com | ok | 44 | 311394 |
+| apps.apple.com | ok | 16 | 11864 |
 | e.vnexpress.net | ok | 7 | 177196 |
+| vietnamnews.vn | blocked | 7 | 661 |
 | vietnamspot.ru | ok | 7 | 131311 |
 | apps.apple.com | thin | 6 | 0 |
 | vietnamnet.vn | failed | 6 | 0 |
-| vietnamnews.vn | blocked | 6 | 552 |
 | expat.com | cached | 5 | 0 |
+| phnompenhpost.com | ok | 5 | 54771 |
+| cambodianess.com | ok | 4 | 17117 |
 | dfdl.com | thin | 4 | 60 |
 | e27.co | ok | 4 | 142559 |
 | food.grab.com | ok | 4 | 4114 |
@@ -27,6 +29,7 @@
 | wanderlog.com | ok | 4 | 78818 |
 | community.shopify.com | ok | 3 | 14373 |
 | dev.to | ok | 3 | 20668 |
+| foodpanda.com.kh | thin | 3 | 166 |
 | news.ycombinator.com | ok | 3 | 73907 |
 | aseanbriefing.com | ok | 2 | 56009 |
 | bakermckenzie.com | ok | 2 | 11716 |
@@ -36,11 +39,9 @@
 | example.com | ok | 2 | 682 |
 | expat.com | blocked | 2 | 237 |
 | fablabs.io | ok | 2 | 5578 |
-| foodpanda.com.kh | thin | 2 | 26 |
 | happycow.net | ok | 2 | 43719 |
 | ips-cambodia.com | ok | 2 | 43878 |
 | kh.andersen.com | ok | 2 | 6529 |
-| phnompenhpost.com | ok | 2 | 22243 |
 | producthunt.com | blocked | 2 | 244 |
 | sapo.vn | ok | 2 | 32583 |
 | thesmartlocal.com | ok | 2 | 16894 |
@@ -57,6 +58,7 @@
 | apsara-digital.pages.dev | ok | 1 | 2470 |
 | arxiv.org | ok | 1 | 8878 |
 | arxiv.org | thin | 1 | 26 |
+| aseannow.com | blocked | 1 | 125 |
 | atcamconsulting.com | ok | 1 | 2390 |
 | baodanang.vn | failed | 1 | 0 |
 | baovanhoa.vn | ok | 1 | 10573 |
@@ -70,7 +72,7 @@
 | business.google.com | ok | 1 | 2295 |
 | cambodgemag.com | ok | 1 | 4545 |
 | cambodia.embassy.gov.au | ok | 1 | 4178 |
-| cambodianess.com | ok | 1 | 4981 |
+| cambodianess.com | cached | 1 | 0 |
 | cambodianess.com | thin | 1 | 9 |
 | cambojanews.com | ok | 1 | 7224 |
 | capterra.com | closed | 1 | 0 |
@@ -93,9 +95,11 @@
 | eurocham-cambodia.org | ok | 1 | 923 |
 | extensionembed.wanderlog.com | ok | 1 | 19797 |
 | faculty.haas.berkeley.edu | ok | 1 | 13054 |
+| foodpanda.com.kh | ok | 1 | 8257 |
 | foody.vn | ok | 1 | 8566 |
 | g2.com | closed | 1 | 0 |
 | google.com | closed | 1 | 0 |
+| grantourismotravels.com | ok | 1 | 16143 |
 | groups.google.com | ok | 1 | 879 |
 | guesty.com | ok | 1 | 18883 |
 | gurachek.substack.com | ok | 1 | 4040 |
@@ -125,6 +129,7 @@
 | movekh.com | ok | 1 | 1126 |
 | movetoasia.com | ok | 1 | 3246 |
 | muaban.net | ok | 1 | 3171 |
+| nationthailand.com | ok | 1 | 4871 |
 | news.laodong.vn | ok | 1 | 16790 |
 | news.osu.edu | cached | 1 | 0 |
 | news.osu.edu | ok | 1 | 2943 |
