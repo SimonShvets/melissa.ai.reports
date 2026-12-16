@@ -1,27 +1,27 @@
 # Чтение страниц за 14 дн.
 
-- ok: 245, токенов 2437336
+- ok: 252, токенов 2541655
 - thin: 22, токенов 1230
-- blocked: 17, токенов 1937
+- blocked: 18, токенов 2025
 - cached: 16, токенов 0
-- failed: 11, токенов 0
+- failed: 13, токенов 0
 - closed: 7, токенов 0
 - refused: 1, токенов 0
 
 | сайт | итог | раз | токенов |
 |---|---|---|---|
-| expat.com | ok | 44 | 311394 |
-| apps.apple.com | ok | 16 | 11864 |
+| expat.com | ok | 45 | 321724 |
+| apps.apple.com | ok | 17 | 11864 |
+| vietnamnews.vn | blocked | 8 | 749 |
 | e.vnexpress.net | ok | 7 | 177196 |
-| vietnamnews.vn | blocked | 7 | 661 |
+| vietnamnet.vn | failed | 7 | 0 |
 | vietnamspot.ru | ok | 7 | 131311 |
 | apps.apple.com | thin | 6 | 0 |
-| vietnamnet.vn | failed | 6 | 0 |
+| e27.co | ok | 5 | 177005 |
 | expat.com | cached | 5 | 0 |
 | phnompenhpost.com | ok | 5 | 54771 |
 | cambodianess.com | ok | 4 | 17117 |
 | dfdl.com | thin | 4 | 60 |
-| e27.co | ok | 4 | 142559 |
 | food.grab.com | ok | 4 | 4114 |
 | grab.com | ok | 4 | 38658 |
 | news.tuoitre.vn | ok | 4 | 14410 |
@@ -31,6 +31,7 @@
 | dev.to | ok | 3 | 20668 |
 | foodpanda.com.kh | thin | 3 | 166 |
 | news.ycombinator.com | ok | 3 | 73907 |
+| numbeo.com | ok | 3 | 44480 |
 | aseanbriefing.com | ok | 2 | 56009 |
 | bakermckenzie.com | ok | 2 | 11716 |
 | bls.gov | ok | 2 | 26188 |
@@ -39,6 +40,7 @@
 | example.com | ok | 2 | 682 |
 | expat.com | blocked | 2 | 237 |
 | fablabs.io | ok | 2 | 5578 |
+| grantourismotravels.com | ok | 2 | 31206 |
 | happycow.net | ok | 2 | 43719 |
 | ips-cambodia.com | ok | 2 | 43878 |
 | kh.andersen.com | ok | 2 | 6529 |
@@ -99,7 +101,6 @@
 | foody.vn | ok | 1 | 8566 |
 | g2.com | closed | 1 | 0 |
 | google.com | closed | 1 | 0 |
-| grantourismotravels.com | ok | 1 | 16143 |
 | groups.google.com | ok | 1 | 879 |
 | guesty.com | ok | 1 | 18883 |
 | gurachek.substack.com | ok | 1 | 4040 |
@@ -120,6 +121,7 @@
 | ketoananpha.vn | ok | 1 | 10065 |
 | ketoanleanh.edu.vn | ok | 1 | 32452 |
 | khmertimeskh.com | blocked | 1 | 132 |
+| koolershop.com | failed | 1 | 0 |
 | lapaixpartners-assoc.com.kh | ok | 1 | 2109 |
 | livingdanang-site.pages.dev | ok | 1 | 773 |
 | menutiger.com | ok | 1 | 6880 |
