@@ -1,30 +1,30 @@
 # Чтение страниц за 14 дн.
 
-- ok: 252, токенов 2541655
+- ok: 259, токенов 2582044
 - thin: 22, токенов 1230
 - blocked: 18, токенов 2025
-- cached: 16, токенов 0
+- cached: 18, токенов 0
 - failed: 13, токенов 0
 - closed: 7, токенов 0
 - refused: 1, токенов 0
 
 | сайт | итог | раз | токенов |
 |---|---|---|---|
-| expat.com | ok | 45 | 321724 |
-| apps.apple.com | ok | 17 | 11864 |
+| expat.com | ok | 48 | 348355 |
+| apps.apple.com | ok | 18 | 11864 |
 | vietnamnews.vn | blocked | 8 | 749 |
 | e.vnexpress.net | ok | 7 | 177196 |
 | vietnamnet.vn | failed | 7 | 0 |
 | vietnamspot.ru | ok | 7 | 131311 |
 | apps.apple.com | thin | 6 | 0 |
+| expat.com | cached | 6 | 0 |
+| news.tuoitre.vn | ok | 6 | 23810 |
+| cambodianess.com | ok | 5 | 21475 |
 | e27.co | ok | 5 | 177005 |
-| expat.com | cached | 5 | 0 |
 | phnompenhpost.com | ok | 5 | 54771 |
-| cambodianess.com | ok | 4 | 17117 |
 | dfdl.com | thin | 4 | 60 |
 | food.grab.com | ok | 4 | 4114 |
 | grab.com | ok | 4 | 38658 |
-| news.tuoitre.vn | ok | 4 | 14410 |
 | siemreaphub.com | ok | 4 | 9495 |
 | wanderlog.com | ok | 4 | 78818 |
 | community.shopify.com | ok | 3 | 14373 |
@@ -135,6 +135,7 @@
 | news.laodong.vn | ok | 1 | 16790 |
 | news.osu.edu | cached | 1 | 0 |
 | news.osu.edu | ok | 1 | 2943 |
+| news.tuoitre.vn | cached | 1 | 0 |
 | news.tuoitre.vn | failed | 1 | 0 |
 | nomadlawyer.org | ok | 1 | 11261 |
 | opendevelopmentcambodia.net | ok | 1 | 23439 |
