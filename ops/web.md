@@ -1,28 +1,26 @@
 # Чтение страниц за 14 дн.
 
-- ok: 259, токенов 2582044
-- thin: 22, токенов 1230
-- blocked: 18, токенов 2025
-- cached: 18, токенов 0
-- failed: 13, токенов 0
-- closed: 7, токенов 0
-- refused: 1, токенов 0
+- ok: 245, токенов 2381100
+- thin: 21, токенов 1230
+- cached: 17, токенов 0
+- blocked: 16, токенов 1793
+- failed: 11, токенов 0
 
 | сайт | итог | раз | токенов |
 |---|---|---|---|
-| expat.com | ok | 48 | 348355 |
-| apps.apple.com | ok | 18 | 11864 |
-| vietnamnews.vn | blocked | 8 | 749 |
-| e.vnexpress.net | ok | 7 | 177196 |
-| vietnamnet.vn | failed | 7 | 0 |
+| expat.com | ok | 48 | 340919 |
+| apps.apple.com | ok | 16 | 0 |
+| vietnamnews.vn | blocked | 8 | 771 |
 | vietnamspot.ru | ok | 7 | 131311 |
 | apps.apple.com | thin | 6 | 0 |
+| e.vnexpress.net | ok | 6 | 153250 |
 | expat.com | cached | 6 | 0 |
 | news.tuoitre.vn | ok | 6 | 23810 |
+| vietnamnet.vn | failed | 6 | 0 |
 | cambodianess.com | ok | 5 | 21475 |
-| e27.co | ok | 5 | 177005 |
 | phnompenhpost.com | ok | 5 | 54771 |
 | dfdl.com | thin | 4 | 60 |
+| e27.co | ok | 4 | 125752 |
 | food.grab.com | ok | 4 | 4114 |
 | grab.com | ok | 4 | 38658 |
 | siemreaphub.com | ok | 4 | 9495 |
@@ -30,25 +28,22 @@
 | community.shopify.com | ok | 3 | 14373 |
 | dev.to | ok | 3 | 20668 |
 | foodpanda.com.kh | thin | 3 | 166 |
-| news.ycombinator.com | ok | 3 | 73907 |
 | numbeo.com | ok | 3 | 44480 |
 | aseanbriefing.com | ok | 2 | 56009 |
 | bakermckenzie.com | ok | 2 | 11716 |
 | bls.gov | ok | 2 | 26188 |
 | en.vietnamplus.vn | ok | 2 | 25886 |
 | en.vneconomy.vn | ok | 2 | 6965 |
-| example.com | ok | 2 | 682 |
 | expat.com | blocked | 2 | 237 |
 | fablabs.io | ok | 2 | 5578 |
 | grantourismotravels.com | ok | 2 | 31206 |
 | happycow.net | ok | 2 | 43719 |
 | ips-cambodia.com | ok | 2 | 43878 |
 | kh.andersen.com | ok | 2 | 6529 |
-| producthunt.com | blocked | 2 | 244 |
-| sapo.vn | ok | 2 | 32583 |
+| news.laodong.vn | ok | 2 | 28820 |
+| news.ycombinator.com | ok | 2 | 69881 |
 | thesmartlocal.com | ok | 2 | 16894 |
 | thestar.com.my | ok | 2 | 32817 |
-| vcci.com.vn | ok | 2 | 20462 |
 | 3dprint.com | ok | 1 | 19785 |
 | 5405998877459.gumroad.com | ok | 1 | 447 |
 | aceround.app | ok | 1 | 5095 |
@@ -65,7 +60,6 @@
 | baodanang.vn | failed | 1 | 0 |
 | baovanhoa.vn | ok | 1 | 10573 |
 | bfm.ru | ok | 1 | 19743 |
-| bigseller.com | ok | 1 | 14066 |
 | bizhub.vietnamnews.vn | ok | 1 | 5646 |
 | blogs.duanemorris.com | ok | 1 | 3539 |
 | bls.gov | cached | 1 | 0 |
@@ -77,7 +71,7 @@
 | cambodianess.com | cached | 1 | 0 |
 | cambodianess.com | thin | 1 | 9 |
 | cambojanews.com | ok | 1 | 7224 |
-| capterra.com | closed | 1 | 0 |
+| canadiabank.com.kh | ok | 1 | 1483 |
 | china-briefing.com | ok | 1 | 20346 |
 | chops.vn | ok | 1 | 2074 |
 | coingape.com | ok | 1 | 11175 |
@@ -88,7 +82,6 @@
 | dotnet.microsoft.com | ok | 1 | 4347 |
 | drops.dagstuhl.de | cached | 1 | 0 |
 | drops.dagstuhl.de | ok | 1 | 5699 |
-| e27.co | cached | 1 | 0 |
 | ecolepauldubrule.org | ok | 1 | 2115 |
 | econ.ucsb.edu | ok | 1 | 13313 |
 | en.vietstock.vn | ok | 1 | 50703 |
@@ -98,10 +91,6 @@
 | extensionembed.wanderlog.com | ok | 1 | 19797 |
 | faculty.haas.berkeley.edu | ok | 1 | 13054 |
 | foodpanda.com.kh | ok | 1 | 8257 |
-| foody.vn | ok | 1 | 8566 |
-| g2.com | closed | 1 | 0 |
-| google.com | closed | 1 | 0 |
-| groups.google.com | ok | 1 | 879 |
 | guesty.com | ok | 1 | 18883 |
 | gurachek.substack.com | ok | 1 | 4040 |
 | habr.com | ok | 1 | 4589 |
@@ -113,26 +102,19 @@
 | hyrotrader.com | ok | 1 | 2348 |
 | index.vn | cached | 1 | 0 |
 | index.vn | ok | 1 | 4682 |
-| indiehackers.com | ok | 1 | 16313 |
 | internationalinvestment.biz | ok | 1 | 7936 |
-| internations.org | closed | 1 | 0 |
 | ips-cambodia.com | thin | 1 | 77 |
 | jblmekong.com | ok | 1 | 1205 |
-| ketoananpha.vn | ok | 1 | 10065 |
-| ketoanleanh.edu.vn | ok | 1 | 32452 |
-| khmertimeskh.com | blocked | 1 | 132 |
 | koolershop.com | failed | 1 | 0 |
 | lapaixpartners-assoc.com.kh | ok | 1 | 2109 |
 | livingdanang-site.pages.dev | ok | 1 | 773 |
 | menutiger.com | ok | 1 | 6880 |
 | moandanang-astro.pages.dev | ok | 1 | 3763 |
-| moit.gov.vn | failed | 1 | 0 |
 | momo.vn | ok | 1 | 3959 |
 | movekh.com | ok | 1 | 1126 |
 | movetoasia.com | ok | 1 | 3246 |
 | muaban.net | ok | 1 | 3171 |
 | nationthailand.com | ok | 1 | 4871 |
-| news.laodong.vn | ok | 1 | 16790 |
 | news.osu.edu | cached | 1 | 0 |
 | news.osu.edu | ok | 1 | 2943 |
 | news.tuoitre.vn | cached | 1 | 0 |
@@ -142,17 +124,17 @@
 | ophyai.com | ok | 1 | 6044 |
 | parish.cv | ok | 1 | 5107 |
 | payhip.com | blocked | 1 | 118 |
-| play.google.com | ok | 1 | 6041 |
 | policyedge.in | ok | 1 | 4323 |
 | pos.toasttab.com | ok | 1 | 14582 |
+| producthunt.com | blocked | 1 | 122 |
 | qualitybytes.de | ok | 1 | 2144 |
 | quantpedia.com | ok | 1 | 4529 |
 | realestate.com.kh | ok | 1 | 10644 |
-| reddit.com | closed | 1 | 0 |
 | rentals-danang.pages.dev | ok | 1 | 1489 |
 | restaurant1.iptp.net | failed | 1 | 0 |
 | rubenespada.es | ok | 1 | 2794 |
 | saigoneer.com | thin | 1 | 18 |
+| sapo.vn | ok | 1 | 14376 |
 | scmp.com | ok | 1 | 1438 |
 | score.org | ok | 1 | 20705 |
 | sggp.org.vn | ok | 1 | 36368 |
@@ -161,7 +143,6 @@
 | solvery.io | ok | 1 | 7644 |
 | t-j.ru | cached | 1 | 0 |
 | t-j.ru | ok | 1 | 50392 |
-| techinasia.com | closed | 1 | 0 |
 | theculturetrip.com | blocked | 1 | 109 |
 | thefreshloaf.com | ok | 1 | 8019 |
 | thegodfunded.com | ok | 1 | 10404 |
@@ -172,9 +153,8 @@
 | tradefairdates.com | ok | 1 | 5348 |
 | tradezella.com | thin | 1 | 772 |
 | tripadvisor.co.uk | thin | 1 | 0 |
-| tripadvisor.com | thin | 1 | 0 |
-| trustpilot.com | closed | 1 | 0 |
 | upwork.com | thin | 1 | 89 |
+| vcci.com.vn | ok | 1 | 11801 |
 | vibecoderescue.dev | ok | 1 | 3231 |
 | vietanlaw.com | cached | 1 | 0 |
 | vietanlaw.com | ok | 1 | 6760 |
@@ -187,6 +167,5 @@
 | vir.com.vn | ok | 1 | 7110 |
 | vntravellive.com | cached | 1 | 0 |
 | vntravellive.com | ok | 1 | 13242 |
-| websearch | refused | 1 | 0 |
 | yellowpages.vn | blocked | 1 | 187 |
 | ykgglobal.com | ok | 1 | 8429 |
