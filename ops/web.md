@@ -1,15 +1,15 @@
 # Чтение страниц за 14 дн.
 
-- ok: 84, токенов 625160
-- cached: 7, токенов 0
+- ok: 77, токенов 539281
+- cached: 6, токенов 0
 - blocked: 4, токенов 417
 - thin: 3, токенов 140
 - failed: 2, токенов 0
 
 | сайт | итог | раз | токенов |
 |---|---|---|---|
-| expat.com | ok | 30 | 190464 |
-| apps.apple.com | ok | 14 | 0 |
+| expat.com | ok | 29 | 185890 |
+| apps.apple.com | ok | 12 | 0 |
 | cambodianess.com | ok | 4 | 16494 |
 | expat.com | cached | 4 | 0 |
 | news.tuoitre.vn | ok | 4 | 16678 |
@@ -18,7 +18,6 @@
 | vietnamnews.vn | blocked | 3 | 292 |
 | apps.apple.com | thin | 2 | 0 |
 | e.vnexpress.net | ok | 2 | 54441 |
-| en.vietnamplus.vn | ok | 2 | 25886 |
 | grantourismotravels.com | ok | 2 | 31206 |
 | aseanbriefing.com | ok | 1 | 26758 |
 | aseannow.com | blocked | 1 | 125 |
@@ -27,15 +26,12 @@
 | cambodia.embassy.gov.au | ok | 1 | 4178 |
 | cambodianess.com | cached | 1 | 0 |
 | canadiabank.com.kh | ok | 1 | 1483 |
-| community.shopify.com | ok | 1 | 4716 |
 | e27.co | ok | 1 | 34446 |
 | ecolepauldubrule.org | ok | 1 | 2115 |
-| en.vietstock.vn | ok | 1 | 50703 |
 | en.vneconomy.vn | ok | 1 | 4478 |
 | foodpanda.com.kh | ok | 1 | 8257 |
 | foodpanda.com.kh | thin | 1 | 140 |
 | grandsmoulinsdeparis.com | ok | 1 | 431 |
-| index.vn | cached | 1 | 0 |
 | index.vn | ok | 1 | 3440 |
 | koolershop.com | failed | 1 | 0 |
 | lapaixpartners-assoc.com.kh | ok | 1 | 2109 |

@@ -8,7 +8,6 @@
 | biz_framing_start | S9b78b8 | (текст из готовой строки) JobCheck.cs:36 | 1 | 2026-12-18 02:34 |
 | biz_unit_economics | Sc49de4 | (текст из готовой строки) UnitEconomics.cs:38 | 1 | 2026-12-16 11:53 |
 | heavy_queue_next | unexpected | ArgumentException | 1 | 2026-12-14 01:21 |
-| market_fact_save | Vda71fc | {name}: не длиннее {max} символов. | 1 | 2026-12-11 02:35 |
 | menu_ingredient_price | Vce171e | {what} — не длиннее {MaxNameLength} символов. | 1 | 2026-12-16 00:43 |
 | place_point_save | V979285 | Заметка — не длиннее {MaxNoteLength} символов. | 1 | 2026-12-14 07:08 |
 | scout_candidate_save | S6894fa | (текст из готовой строки) ScoutRepository.cs:277 | 1 | 2026-12-16 02:34 |
@@ -17,53 +16,53 @@
 
 | инструмент | вызовов | ошибок | среднее, мс | максимум, мс |
 |---|---|---|---|---|
-| heavy_queue_next | 337 | 1 | 44 | 583 |
-| web_read | 84 | 0 | 7853 | 28869 |
-| biz_assumption_set | 81 | 1 | 94 | 907 |
+| heavy_queue_next | 337 | 1 | 43 | 583 |
+| web_read | 78 | 0 | 7654 | 28869 |
+| biz_assumption_set | 70 | 1 | 84 | 907 |
 | menu_ingredient_price | 66 | 1 | 51 | 257 |
-| scout_candidate_save | 56 | 1 | 125 | 633 |
-| scout_duplicate_check | 53 | 0 | 247 | 1407 |
-| market_fact_search | 45 | 0 | 245 | 777 |
-| market_fact_save | 44 | 1 | 45 | 362 |
-| market_fact_link | 40 | 0 | 28 | 172 |
-| settings_get | 39 | 0 | 69 | 326 |
+| scout_candidate_save | 51 | 1 | 124 | 633 |
+| scout_duplicate_check | 48 | 0 | 232 | 1407 |
+| market_fact_search | 44 | 0 | 246 | 777 |
+| market_fact_save | 41 | 0 | 43 | 362 |
+| market_fact_link | 37 | 0 | 26 | 172 |
 | menu_recipe_save | 37 | 0 | 65 | 378 |
+| settings_get | 37 | 0 | 68 | 326 |
 | biz_market_size | 23 | 0 | 5 | 66 |
-| biz_assumptions_get | 22 | 0 | 79 | 191 |
+| biz_assumptions_get | 20 | 0 | 74 | 186 |
 | routine_mark | 19 | 0 | 43 | 144 |
-| biz_model_run | 18 | 0 | 90 | 244 |
+| biz_model_run | 17 | 0 | 88 | 244 |
 | launch_task_add | 17 | 0 | 82 | 319 |
-| app_reviews | 16 | 0 | 691 | 6992 |
 | menu_show | 15 | 0 | 178 | 337 |
-| test_show | 15 | 0 | 421 | 1304 |
+| test_show | 15 | 0 | 387 | 1304 |
+| app_reviews | 14 | 0 | 254 | 537 |
 | biz_npv_irr | 14 | 0 | 39 | 458 |
-| biz_score_rubric | 14 | 0 | 9 | 52 |
 | bot_proposal_add | 14 | 0 | 79 | 246 |
+| biz_score_rubric | 12 | 0 | 10 | 52 |
 | bot_proposal_list | 12 | 0 | 608 | 1740 |
-| reminders_due | 12 | 0 | 385 | 1128 |
+| reminders_due | 12 | 0 | 381 | 1128 |
 | launch_show | 10 | 0 | 662 | 1090 |
 | place_point_save | 10 | 1 | 197 | 1094 |
 | biz_sensitivity | 9 | 0 | 31 | 63 |
 | biz_unit_economics | 9 | 1 | 1 | 6 |
-| run_log_finish | 9 | 0 | 50 | 143 |
-| scout_run_finish | 9 | 0 | 201 | 357 |
-| scout_run_start | 9 | 0 | 877 | 4191 |
-| scout_signals_save | 9 | 0 | 310 | 1119 |
+| run_log_finish | 8 | 0 | 49 | 143 |
+| scout_run_finish | 8 | 0 | 200 | 357 |
+| scout_run_start | 8 | 0 | 463 | 908 |
+| scout_signals_save | 8 | 0 | 306 | 1119 |
 | biz_projection | 7 | 0 | 1 | 5 |
-| run_log_start | 7 | 0 | 39 | 107 |
-| biz_framing_start | 6 | 1 | 146 | 419 |
-| biz_idea_get | 6 | 0 | 78 | 183 |
-| biz_idea_update | 6 | 0 | 141 | 593 |
-| biz_score_set | 6 | 0 | 115 | 185 |
 | launch_task_done | 6 | 0 | 30 | 83 |
 | memory_save | 6 | 0 | 40 | 67 |
-| biz_framing_choose | 5 | 0 | 926 | 3944 |
-| biz_morph_build | 5 | 0 | 577 | 1402 |
-| biz_variants_save | 5 | 0 | 213 | 315 |
-| biz_variants_score | 5 | 0 | 443 | 802 |
+| run_log_start | 6 | 0 | 42 | 107 |
+| biz_framing_start | 5 | 1 | 91 | 162 |
+| biz_idea_get | 5 | 0 | 85 | 183 |
+| biz_idea_update | 5 | 0 | 50 | 107 |
+| biz_score_set | 5 | 0 | 101 | 157 |
 | launch_knowledge_save | 5 | 0 | 198 | 323 |
-| scout_mini_done | 5 | 0 | 69 | 132 |
+| biz_framing_choose | 4 | 0 | 172 | 248 |
+| biz_morph_build | 4 | 0 | 371 | 593 |
+| biz_variants_save | 4 | 0 | 204 | 315 |
+| biz_variants_score | 4 | 0 | 354 | 527 |
 | launch_draft | 4 | 0 | 576 | 1423 |
+| scout_mini_done | 4 | 0 | 57 | 132 |
 | biz_improvement_save | 3 | 0 | 141 | 183 |
 | launch_expense_add | 3 | 0 | 90 | 170 |
 | memory_retire | 3 | 0 | 15 | 25 |
