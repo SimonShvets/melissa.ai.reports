@@ -1,24 +1,23 @@
 # Чтение страниц за 14 дн.
 
-- ok: 77, токенов 539281
-- cached: 6, токенов 0
+- ok: 67, токенов 470466
 - blocked: 4, токенов 417
+- cached: 3, токенов 0
 - thin: 3, токенов 140
 - failed: 2, токенов 0
 
 | сайт | итог | раз | токенов |
 |---|---|---|---|
-| expat.com | ok | 29 | 185890 |
+| expat.com | ok | 22 | 135583 |
 | apps.apple.com | ok | 12 | 0 |
 | cambodianess.com | ok | 4 | 16494 |
-| expat.com | cached | 4 | 0 |
-| news.tuoitre.vn | ok | 4 | 16678 |
-| phnompenhpost.com | ok | 4 | 43758 |
 | numbeo.com | ok | 3 | 44480 |
+| phnompenhpost.com | ok | 3 | 32528 |
 | vietnamnews.vn | blocked | 3 | 292 |
 | apps.apple.com | thin | 2 | 0 |
 | e.vnexpress.net | ok | 2 | 54441 |
 | grantourismotravels.com | ok | 2 | 31206 |
+| news.tuoitre.vn | ok | 2 | 9400 |
 | aseanbriefing.com | ok | 1 | 26758 |
 | aseannow.com | blocked | 1 | 125 |
 | atcamconsulting.com | ok | 1 | 2390 |
@@ -29,6 +28,7 @@
 | e27.co | ok | 1 | 34446 |
 | ecolepauldubrule.org | ok | 1 | 2115 |
 | en.vneconomy.vn | ok | 1 | 4478 |
+| expat.com | cached | 1 | 0 |
 | foodpanda.com.kh | ok | 1 | 8257 |
 | foodpanda.com.kh | thin | 1 | 140 |
 | grandsmoulinsdeparis.com | ok | 1 | 431 |
