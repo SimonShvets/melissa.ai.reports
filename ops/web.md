@@ -1,6 +1,6 @@
 # Чтение страниц за 14 дн.
 
-- ok: 67, токенов 470466
+- ok: 64, токенов 453529
 - blocked: 4, токенов 417
 - cached: 3, токенов 0
 - thin: 3, токенов 140
@@ -22,11 +22,9 @@
 | aseannow.com | blocked | 1 | 125 |
 | atcamconsulting.com | ok | 1 | 2390 |
 | bmixconsultant.com | ok | 1 | 4016 |
-| cambodia.embassy.gov.au | ok | 1 | 4178 |
 | cambodianess.com | cached | 1 | 0 |
 | canadiabank.com.kh | ok | 1 | 1483 |
 | e27.co | ok | 1 | 34446 |
-| ecolepauldubrule.org | ok | 1 | 2115 |
 | en.vneconomy.vn | ok | 1 | 4478 |
 | expat.com | cached | 1 | 0 |
 | foodpanda.com.kh | ok | 1 | 8257 |
@@ -39,6 +37,5 @@
 | news.laodong.vn | ok | 1 | 12030 |
 | news.tuoitre.vn | cached | 1 | 0 |
 | rattonpantry.co.uk | ok | 1 | 16259 |
-| realestate.com.kh | ok | 1 | 10644 |
 | vietnamnet.vn | failed | 1 | 0 |
 | ykgglobal.com | ok | 1 | 8429 |
