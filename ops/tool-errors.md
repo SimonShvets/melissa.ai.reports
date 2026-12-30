@@ -6,61 +6,55 @@
 |---|---|---|---|---|
 | biz_assumption_set | S6c1307 | (текст из готовой строки) AssumptionRepository.cs:115 | 1 | 2026-12-19 02:41 |
 | biz_framing_start | S9b78b8 | (текст из готовой строки) JobCheck.cs:36 | 1 | 2026-12-18 02:34 |
-| biz_unit_economics | Sc49de4 | (текст из готовой строки) UnitEconomics.cs:38 | 1 | 2026-12-16 11:53 |
-| menu_ingredient_price | Vce171e | {what} — не длиннее {MaxNameLength} символов. | 1 | 2026-12-16 00:43 |
-| scout_candidate_save | S6894fa | (текст из готовой строки) ScoutRepository.cs:277 | 1 | 2026-12-16 02:34 |
 
 ## Вызовы за 14 дн.
 
 | инструмент | вызовов | ошибок | среднее, мс | максимум, мс |
 |---|---|---|---|---|
-| heavy_queue_next | 328 | 0 | 40 | 900 |
-| menu_ingredient_price | 66 | 1 | 51 | 257 |
-| biz_assumption_set | 44 | 1 | 66 | 907 |
-| web_read | 40 | 0 | 8886 | 28869 |
-| menu_recipe_save | 37 | 0 | 65 | 378 |
-| scout_candidate_save | 33 | 1 | 107 | 387 |
-| scout_duplicate_check | 30 | 0 | 285 | 1407 |
-| biz_market_size | 28 | 0 | 8 | 104 |
-| market_fact_search | 23 | 0 | 320 | 777 |
-| settings_get | 21 | 0 | 88 | 326 |
-| market_fact_link | 18 | 0 | 31 | 172 |
-| launch_task_add | 17 | 0 | 82 | 319 |
-| market_fact_save | 17 | 0 | 48 | 234 |
-| menu_show | 15 | 0 | 178 | 337 |
-| test_show | 15 | 0 | 217 | 880 |
-| biz_npv_irr | 14 | 0 | 39 | 458 |
-| reminders_due | 13 | 0 | 296 | 1128 |
-| routine_mark | 11 | 0 | 42 | 118 |
-| biz_assumptions_get | 10 | 0 | 61 | 149 |
-| launch_show | 10 | 0 | 716 | 1090 |
-| app_reviews | 9 | 0 | 233 | 317 |
-| biz_unit_economics | 9 | 1 | 1 | 6 |
-| bot_proposal_add | 9 | 0 | 113 | 366 |
-| biz_model_run | 8 | 0 | 109 | 244 |
-| bot_proposal_list | 8 | 0 | 718 | 1740 |
-| biz_projection | 7 | 0 | 1 | 5 |
-| biz_score_rubric | 7 | 0 | 10 | 52 |
-| launch_task_done | 6 | 0 | 30 | 83 |
+| heavy_queue_next | 330 | 0 | 37 | 900 |
+| biz_assumption_set | 31 | 1 | 38 | 89 |
+| web_read | 31 | 0 | 8972 | 17029 |
+| biz_market_size | 29 | 0 | 8 | 104 |
+| scout_candidate_save | 23 | 0 | 100 | 316 |
+| scout_duplicate_check | 20 | 0 | 216 | 777 |
+| settings_get | 19 | 0 | 98 | 326 |
+| launch_task_add | 18 | 0 | 79 | 319 |
+| test_show | 15 | 0 | 173 | 719 |
+| market_fact_search | 13 | 0 | 388 | 777 |
+| reminders_due | 13 | 0 | 223 | 1033 |
+| routine_mark | 11 | 0 | 45 | 118 |
+| market_fact_link | 9 | 0 | 36 | 172 |
+| app_reviews | 8 | 0 | 228 | 317 |
+| biz_assumptions_get | 8 | 0 | 65 | 149 |
+| launch_knowledge_save | 8 | 0 | 133 | 323 |
+| launch_show | 8 | 0 | 796 | 1090 |
+| market_fact_save | 8 | 0 | 32 | 61 |
+| biz_model_run | 7 | 0 | 89 | 206 |
+| launch_task_done | 7 | 0 | 29 | 83 |
+| bot_proposal_list | 6 | 0 | 926 | 1740 |
 | media_read | 6 | 0 | 355194 | 835403 |
+| menu_show | 6 | 0 | 229 | 337 |
+| biz_score_rubric | 5 | 0 | 4 | 11 |
 | launch_expense_add | 5 | 0 | 68 | 170 |
-| launch_knowledge_save | 5 | 0 | 198 | 323 |
-| run_log_finish | 5 | 0 | 98 | 252 |
-| scout_run_finish | 5 | 0 | 213 | 357 |
-| scout_run_start | 5 | 0 | 387 | 630 |
-| scout_signals_save | 5 | 0 | 409 | 1119 |
-| biz_framing_start | 4 | 1 | 88 | 162 |
-| biz_framing_choose | 3 | 0 | 184 | 248 |
-| biz_idea_update | 3 | 0 | 69 | 107 |
-| biz_morph_build | 3 | 0 | 297 | 409 |
-| biz_score_set | 3 | 0 | 82 | 109 |
-| biz_variants_save | 3 | 0 | 197 | 315 |
-| biz_variants_score | 3 | 0 | 296 | 484 |
-| run_log_start | 3 | 0 | 51 | 107 |
-| scout_mini_done | 3 | 0 | 66 | 132 |
+| menu_ingredient_price | 5 | 0 | 121 | 257 |
+| bot_proposal_add | 4 | 0 | 195 | 366 |
+| run_log_finish | 4 | 0 | 115 | 252 |
+| scout_run_finish | 4 | 0 | 199 | 357 |
+| scout_run_start | 4 | 0 | 375 | 630 |
+| scout_signals_save | 4 | 0 | 429 | 1119 |
+| biz_framing_start | 3 | 1 | 78 | 162 |
+| biz_framing_choose | 2 | 0 | 198 | 248 |
+| biz_idea_update | 2 | 0 | 50 | 67 |
+| biz_morph_build | 2 | 0 | 241 | 362 |
+| biz_score_set | 2 | 0 | 69 | 87 |
+| biz_unit_economics | 2 | 0 | 5 | 6 |
+| biz_variants_save | 2 | 0 | 139 | 213 |
+| biz_variants_score | 2 | 0 | 283 | 484 |
 | memory_review | 2 | 0 | 301 | 523 |
 | memory_search | 2 | 0 | 194 | 259 |
 | reminders_mark_sent | 2 | 0 | 117 | 168 |
+| run_log_start | 2 | 0 | 66 | 107 |
+| scout_mini_done | 2 | 0 | 72 | 132 |
 | self_review_inputs | 2 | 0 | 1599 | 2882 |
 | web_read_stats | 2 | 0 | 774 | 1301 |
 | biz_decision_close | 1 | 0 | 122 | 122 |
